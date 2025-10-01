@@ -1,0 +1,95 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+out/
+.tmp/
+.temp/
+.cache/
+.expo/
+.expo-shared/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*.iml
+
+# React Native / Expo
+.expo/*
+.expo-shared/*
+.expo-dev-cache/*
+.expo-staging/*
+web-build/
+.expo/*
+.expo-dev/*
+expo-env.d.ts
+
+# iOS
+ios/Pods/
+ios/build/
+ios/DerivedData/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata
+project.xcworkspace/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/.settings/
+android/build/
+android/app/build/
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/gradle/
+android/*.iml
+android/.cxx/
+
+# Xcode user data
+*.xcuserdatad
+*.xcscmblueprint
+
+# Simulator/device
+*.simstate
+*.simsettings
+*.deviceinfo
+
+# Misc
+*.orig
+*.rej
+*.bak
+*.tmp
+*~
